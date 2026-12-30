@@ -24,10 +24,6 @@ Holder and covers for a 34 mm trackball with a PMW3360 sensor.
 - [MF80-Orthodox](https://github.com/my-fi-25073/MF80/blob/main/KicadFiles/MF80-Orthodox/README.md)
 - [RC-2XXA](https://github.com/my-fi-25073/RC-25XX-KEYrschwein)
 
-## Credits
-
-The covers were made by MYFI and HYT of KeyKidsLabs, and are published here with permission.
-
 ## License
 
 Original hardware designs by MYFI · [MIT](LICENSE)

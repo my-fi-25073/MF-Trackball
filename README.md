@@ -20,7 +20,7 @@ Holder and covers for a 34 mm trackball with a PMW3360 sensor.
 ## Boards
 
 - [MF60-Gondola](https://github.com/my-fi-25073/MF60/blob/main/KicadFiles/MF60-Gondola/README.md)
-- [MF65-EAVA](https://github.com/my-fi-25073/MF65/blob/main/KicadFiles/MF65-EAVA/README.md)
+- [MF65-EAVA](https://github.com/my-fi-25073/MF60/blob/main/KicadFiles/MF65-EAVA/README.md)
 - [MF80-Orthodox](https://github.com/my-fi-25073/MF80/blob/main/KicadFiles/MF80-Orthodox/README.md)
 - [RC-2XXA](https://github.com/my-fi-25073/RC-25XX-KEYrschwein)
 
